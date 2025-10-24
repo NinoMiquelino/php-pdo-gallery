@@ -51,7 +51,8 @@ Este projeto demonstra a integração completa de Upload de Arquivos, Programaç
 php-pdo-gallery/
 ├── index.html
 ├── api.php
-├── WeatherClient.php
+├── Database.php
+├── GalleryManager.php
 ├── README.md
 ├── .gitignore
 ├── 📁 uploads/
